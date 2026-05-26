@@ -2,6 +2,8 @@
 
 **Can a BERT model pre-trained on financial text match human annotators?**
 
+**[Live Dashboard →](https://financial-news-gutb5238uodhhdxmumfmsc.streamlit.app/)**
+
 FinBERT (ProsusAI/finbert) applied to 60 labeled financial headlines from the Financial PhraseBank. Tests sentiment classification accuracy with a confusion matrix, confidence analysis, and a live real-time predictor.
 
 ---
